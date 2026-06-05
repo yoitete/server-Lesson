@@ -1,0 +1,197 @@
+    1  ls
+    2  ls /usr
+    3  pwd
+    4  cd /root
+    5  pwd
+    6  cd usr
+    7  cd /usr
+    8  pwd
+    9  cd /home
+   10  pwd
+   11  mkdir test1
+   12  pwd
+   13  ls
+   14  cd /home
+   15  mkdir test2/test3
+   16  cd /home
+   17  mkdir -p test2/test3
+   18  ls
+   19  ls test2
+   20  pwd
+   21  touch test1/index.php
+   22  le test1
+   23  ls test1
+   24  cd /home/test1 && ls
+   25  cd /home/test1
+   26  cp index.php copy.php
+   27  ls
+   28  cd /home
+   29  cp -r test1 test4
+   30  ls
+   31  ls
+   32  ls test4
+   33  cd /home
+   34  mv test2/test3 test3
+   35  ls
+   36  mv test4 test1_copy
+   37  ls
+   38  ls test1
+   39  rm test1/copy.php
+   40  ls test1
+   41  rm -r test3
+   42  ls
+   43  rm test1_copy/*.php
+   44  ls test1_copy
+   45  ls
+   46  echo '# Hello World' > README.md
+   47  cat README.md
+   48  echo '# Server Lesson' > README.md
+   49  cat README.md
+   50  cd /home
+   51  echo 'Linux Practice' >> README.md
+   52  echo '-----------------' >> README.md
+   53  cat README.md
+   54  cat README.md
+   55  apt update -y && apt install -y vim
+   56  cd /home
+   57  vi README.md
+   58  cd /root
+   59  mkdir server_lesson && cd server_lesson
+   60  apt update -y && apt install -y git
+   61  git version
+   62  git init
+   63  touch first.txt
+   64  pwd
+   65  ls
+   66  pwd
+   67  cd server_lesson/linux_practice1
+   68  ls
+   69  pwd
+   70  ls
+   71   mkdir linux_practice1
+   72  ls
+   73  cd linux_practice1
+   74  pwd
+   75  mkdir public
+   76  ls
+   77  cd public
+   78  ls
+   79  tuch index.php
+   80  ls
+   81  cp index.php index_bk.php
+   82  touch index.php
+   83  ls
+   84  cp index.php index_bk.php
+   85  ls
+   86  cd linux_practice1
+   87  cd ..
+   88  pwd
+   89  ls
+   90  cp -r public tmp
+   91  tree -d
+   92  cd /root/server_lesson
+   93  tree
+   94  apt update
+   95  tree
+   96  apt install -y tree
+   97  tree
+   98   rm /root/server_lesson/linux_practice1/tmp/index_bk.php
+   99  ls
+  100  tree
+  101  docker compose version
+  102  pwd
+  103  cat README.md
+  104  vi README.md
+  105  vi README.md
+  106  vi README.md
+  107   locale
+  108  apt install -y locales
+  109  sed -i 's/# *\(ja_JP.UTF-8\)/\1/' /etc/locale.gen
+  110  locale-gen
+  111  vi README.md
+  112  cat > /root/server_lesson/README.md << 'EOF'
+  113    # Linux Practice ― 学んだコマンド一覧
+  114    ## ディレクトリ・場所の確認
+  115    - `ls` : 一覧表示
+  116    - `ls -a` : 不可視ファイルも表示
+  117    - `ls -l` : 詳細情報を表示
+  118    - `ls -la` : オプションをまとめて指定
+  119    - `pwd` : 現在のディレクトリを表示
+  120
+  121    ## ディレクトリ移動
+  122    - `cd ~` : ホームディレクトリへ
+  123    - `cd /` : ルートディレクトリへ
+  124    - `cd -` : 直前のディレクトリへ
+  125    - `cd .` : その場（移動しない）
+  126    - `cd ..` : 1つ上へ
+  127    - `cd ../../` : 2つ上へ
+  128
+  129    ## 作成
+  130    - `mkdir` : ディレクトリ作成
+  131    - `mkdir -p` : 途中の階層もまとめて作成
+  132    - `touch` : 空ファイル作成
+  133    ## コピー・移動・削除
+  134    - `cp` : ファイルをコピー
+  135    - `cp -r` : ディレクトリごとコピー
+  136    - `mv` : 移動／リネーム
+  137    - `rm` : ファイル削除
+  138    - `rm -r` : ディレクトリごと削除
+  139    - `rm -f` : 警告なしで強制削除（`rm -rf /` は絶対NG）
+  140    ## 演算子・記号
+  141    - `&&` : 左辺が成功したら右辺を実行
+  142    - `*` : 0文字以上の任意の文字（ワイルドカード）
+  143    - `?` : 任意の1文字（ワイルドカード）
+  144    ## リダイレクト・表示
+  145    - `>` : 出力をファイルに上書き
+  146    - `>>` : 出力をファイルに追記
+  147    - `cat` : ファイルの中身を表示
+  148    ## エディタ（vim / vi）
+  149    - `vi ファイル名` : エディタで開く
+  150    - `i` : インサートモードへ
+  151    - `Esc` : ノーマルモードへ
+  152    - `:w` : 保存
+  153    - `:wq` : 保存して終了
+  154    - `:q!` : 保存せずに終了
+  155    - `j` / `k` / `h` / `l` : 下／上／左／右へ移動
+  156    - `u` : 1つ戻す
+  157    - `Ctrl + r` : やり直�
+  158  rm /root/server_lesson/README.md
+  159  export LC_ALL=ja_JP.UTF-8
+  160  EOF
+  161  export LANG=ja_JP.UTF-8
+  162  export LC_ALL=ja_JP.UTF-8
+  163  cat /root/server_lesson/README.md
+  164  cat /root/server_lesson/README.md
+  165  vi README.md
+  166  vi README.md
+  167  vi README.md
+  168  vi README.md
+  169  vi README.md
+  170  docker compose exec php-apache bash
+  171  docker compose up -d php-apache
+  172  /c
+  173  pwd
+  174  find ~ -type d -name "docker_lesson" 2>/dev/null
+  175  exit
+  176   cd ~/server_lesson
+  177  mkdir -p linux_practice2/documents
+  178  touch linux_practice2/documents/gizumo{01..50}.md
+  179  mkdir linux_practice2/trash
+  180  mv linux_practice2/documents/gizumo{20..40}.md linux_practice2/trash/
+  181  touch linux_practice2/.gitignore
+  182  vi linux_practice2/.gitignore
+  183  vi linux_practice2/.gitignore
+  184  vi linux_practice2/.gitignore
+  185  history 300
+  186  pwd
+  187  ls
+  188  cd linux_practice2
+  189  pwd
+  190  touch exec_command.log
+  191  ls
+  192  exec_command.log
+  193  vi linux_practice2/exec_command.log
+  194   vi linux_practice2/exec_command.log
+  195  vi linux_practice2/exec_command.log
+  196  vi linux_practice2/exec_command.log
+  197  history 300
